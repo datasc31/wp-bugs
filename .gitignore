@@ -1,0 +1,9 @@
+# Bug reproduction outputs
+/bugs/**/data/
+/bugs/**/logs/
+/bugs/**/.run/
+/bugs/**/output/
+/bugs/**/results/
+
+# OS / editor
+.DS_Store
