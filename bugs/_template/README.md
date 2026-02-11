@@ -1,5 +1,9 @@
 # Bug 复现说明
 
+## 依赖
+- 需要工具链：`wproj`、`wpgen`、`wparse`
+- 若提供 `run.sh`，请在本文件中补充额外依赖
+
 ## 摘要
 - Issue: #<issue_id>
 - 标题: <short title>
